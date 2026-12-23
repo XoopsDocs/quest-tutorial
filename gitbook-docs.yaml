@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Quest Tutorial
+  structure:
+    - type: space
+      key: space-quest-tutorial
+      title: XOOPS Quest Tutorial
+      path: quest-tutorial
+      default: true
+      content:
+        directory: ./
